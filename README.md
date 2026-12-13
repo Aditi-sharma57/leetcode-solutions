@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0041-first-missing-positive) |
+| [0055-jump-game](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0075-sort-colors) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0455-assign-cookies](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0605-can-place-flowers) |
@@ -356,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0055-jump-game) |
 | [0072-edit-distance](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0118-pascals-triangle) |
