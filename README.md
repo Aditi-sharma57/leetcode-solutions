@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1137-n-th-tribonacci-number](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/1137-n-th-tribonacci-number) |
 | [2235-add-two-integers](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/2235-add-two-integers) |
 | [2409-count-days-spent-together](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/2409-count-days-spent-together) |
+| [2413-smallest-even-multiple](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3894-traffic-signal-color](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/3894-traffic-signal-color) |
@@ -549,6 +550,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/0258-add-digits) |
+| [2413-smallest-even-multiple](https://github.com/Aditi-sharma57/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 ## Newton's Method
 |  |
 | ------- |
